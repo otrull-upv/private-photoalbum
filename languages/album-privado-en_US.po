@@ -1,0 +1,1437 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Album privado 2.0.0\n"
+"Language: en_US\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "Álbum privado"
+msgstr "Private album"
+
+msgid "Revisión"
+msgstr "Review"
+
+msgid "Colaboradores"
+msgstr "Collaborators"
+
+msgid "Fondos"
+msgstr "Backgrounds"
+
+msgid "Ajustes"
+msgstr "Settings"
+
+msgid "No tienes permiso."
+msgstr "You do not have permission."
+
+msgid "Borrador"
+msgstr "Draft"
+
+msgid "Pendiente de revisión"
+msgstr "Pending review"
+
+msgid "Publicada"
+msgstr "Published"
+
+msgid "Devuelta"
+msgstr "Returned"
+
+msgid "<div class=\"wrap apriv-admin\"><h1>Revisión del álbum</h1>"
+msgstr "<div class=\"wrap apriv-admin\"><h1>Album review</h1>"
+
+msgid "%d página aprobada y publicada."
+msgstr "%d page approved and published."
+
+msgid "%d páginas aprobadas y publicadas."
+msgstr "%d pages approved and published."
+
+msgid ""
+"%d página no se ha aprobado porque el colaborador la cambió mientras la "
+"revisabas; vuelve a mirarla."
+msgstr ""
+"%d page was not approved because the collaborator changed it while you were "
+"reviewing it; please look at it again."
+
+msgid ""
+"%d páginas no se han aprobado porque el colaborador las cambió mientras las "
+"revisabas; vuelve a mirarlas."
+msgstr ""
+"%d pages were not approved because the collaborators changed them while you "
+"were reviewing them; please look at them again."
+
+msgid ""
+"<div class=\"notice notice-info\"><p>Aún no has elegido el "
+"<strong>destinatario</strong> del álbum. Hazlo en <a href=\""
+msgstr ""
+"<div class=\"notice notice-info\"><p>You have not chosen the album "
+"<strong>recipient</strong> yet. Do it in <a href=\""
+
+msgid "\">Ajustes</a>.</p></div>"
+msgstr "\">Settings</a>.</p></div>"
+
+msgid ""
+"<div class=\"apriv-spell-all-box\"><button type=\"button\" class=\"button "
+"button-secondary\" id=\"apriv-spell-all\">🔤 Revisar la ortografía de todo el"
+" álbum</button>"
+msgstr ""
+"<div class=\"apriv-spell-all-box\"><button type=\"button\" class=\"button "
+"button-secondary\" id=\"apriv-spell-all\">🔤 Check spelling in the whole "
+"album</button>"
+
+msgid ""
+" <span class=\"apriv-muted\">Páginas publicadas y pendientes, portadas de "
+"sección, título, dedicatoria y bienvenida.</span>"
+msgstr ""
+" <span class=\"apriv-muted\">Published and pending pages, section covers, "
+"title, dedication and welcome message.</span>"
+
+msgid "<h2>Pendientes ("
+msgstr "<h2>Pending ("
+
+msgid "<p>No hay nada pendiente de revisar.</p>"
+msgstr "<p>Nothing is waiting for review.</p>"
+
+msgid ""
+"<label class=\"apriv-bulk-all\"><input type=\"checkbox\" id=\"apriv-bulk-"
+"all\"> Seleccionar todas</label> "
+msgstr ""
+"<label class=\"apriv-bulk-all\"><input type=\"checkbox\" id=\"apriv-bulk-"
+"all\"> Select all</label> "
+
+msgid "Aprobar las marcadas"
+msgstr "Approve selected"
+
+msgid ""
+"<label class=\"apriv-bulk-pick\"><input type=\"checkbox\" form=\"apriv-"
+"bulk\" name=\"pick[]\" value=\""
+msgstr ""
+
+msgid "\"> Marcar</label>"
+msgstr "\"> Select</label>"
+
+msgid " <span class=\"apriv-muted\">· enviada el "
+msgstr " <span class=\"apriv-muted\">· submitted on "
+
+msgid "Nueva versión"
+msgstr "New version"
+
+msgid "Versión publicada ahora"
+msgstr "Currently published version"
+
+msgid "Aprobar y publicar"
+msgstr "Approve and publish"
+
+msgid "\">🔤 Revisar ortografía</button>"
+msgstr "\">🔤 Check spelling</button>"
+
+msgid ""
+"<input type=\"text\" name=\"note\" class=\"regular-text\" "
+"placeholder=\"Comentario para el colaborador (opcional)\">"
+msgstr ""
+"<input type=\"text\" name=\"note\" class=\"regular-text\" "
+"placeholder=\"Comment for the collaborator (optional)\">"
+
+msgid "Devolver"
+msgstr "Return"
+
+msgid "<h2>Publicadas en el álbum ("
+msgstr "<h2>Published in the album ("
+
+msgid "\" target=\"_blank\">Ver el álbum</a></p>"
+msgstr "\" target=\"_blank\">View the album</a></p>"
+
+msgid "Hay cambios: "
+msgstr "Has changes: "
+
+msgid "\">🔤 Revisar ortografía</button><div class=\"apriv-spell\" hidden></div>"
+msgstr "\">🔤 Check spelling</button><div class=\"apriv-spell\" hidden></div>"
+
+msgid ""
+"onsubmit=\"return confirm('¿Retirar esta página del álbum? El colaborador "
+"conserva su borrador.')\""
+msgstr ""
+"onsubmit=\"return confirm('Remove this page from the album? The collaborator"
+" keeps their draft.')\""
+
+msgid "Retirar del álbum"
+msgstr "Remove from album"
+
+msgid "[%s] Revisa tu página del álbum"
+msgstr "[%s] Please review your album page"
+
+msgid "Álbum"
+msgstr "Album"
+
+msgid "Hola %s,"
+msgstr "Hi %s,"
+
+msgid "Han devuelto tu página del álbum para que la revises."
+msgstr "Your album page has been sent back to you for review."
+
+msgid "Comentario:"
+msgstr "Comment:"
+
+msgid "Puedes editarla con tu enlace:"
+msgstr "You can edit it with your link:"
+
+msgid "<div class=\"wrap apriv-admin\"><h1>Colaboradores</h1>"
+msgstr "<div class=\"wrap apriv-admin\"><h1>Collaborators</h1>"
+
+msgid ""
+"<div class=\"notice notice-warning\"><p>No hay página de editor configurada;"
+" los enlaces no funcionarán. Revísalo en <a href=\""
+msgstr ""
+"<div class=\"notice notice-warning\"><p>No editor page is set; links will "
+"not work. Check it in <a href=\""
+
+msgid "<div class=\"apriv-card\"><h2>Añadir colaborador</h2>"
+msgstr "<div class=\"apriv-card\"><h2>Add collaborator</h2>"
+
+msgid ""
+"<input type=\"text\" name=\"name\" required placeholder=\"Nombre\" "
+"class=\"regular-text\"> "
+msgstr ""
+"<input type=\"text\" name=\"name\" required placeholder=\"Name\" "
+"class=\"regular-text\"> "
+
+msgid "Email (opcional, para enviarle el enlace)"
+msgstr "Email (optional, to send them the link)"
+
+msgid "Idioma de sus correos"
+msgstr "Language of their emails"
+
+msgid "Añadir"
+msgstr "Add"
+
+msgid ""
+"<table class=\"widefat striped apriv-"
+"table\"><thead><tr><th>Nombre</th><th>Enlace "
+"personal</th><th>Páginas</th><th>Acciones</th></tr></thead><tbody>"
+msgstr ""
+"<table class=\"widefat striped apriv-"
+"table\"><thead><tr><th>Name</th><th>Personal "
+"link</th><th>Pages</th><th>Actions</th></tr></thead><tbody>"
+
+msgid "<tr><td colspan=\"4\">Todavía no hay colaboradores.</td></tr>"
+msgstr "<tr><td colspan=\"4\">No collaborators yet.</td></tr>"
+
+msgid "<br><span class=\"apriv-badge\">Enlace desactivado</span>"
+msgstr "<br><span class=\"apriv-badge\">Link disabled</span>"
+
+msgid "<details class=\"apriv-edit\"><summary>Editar</summary>"
+msgstr "<details class=\"apriv-edit\"><summary>Edit</summary>"
+
+msgid "Nombre"
+msgstr "Name"
+
+msgid "Email (opcional)"
+msgstr "Email (optional)"
+
+msgid "Máximo de páginas"
+msgstr "Maximum pages"
+
+msgid "%d (general)"
+msgstr "%d (default)"
+
+msgid "Guardar"
+msgstr "Save"
+
+msgid ""
+"\" onfocus=\"this.select()\"><button type=\"button\" class=\"button apriv-"
+"copy-btn\">Copiar</button></div>"
+msgstr ""
+"\" onfocus=\"this.select()\"><button type=\"button\" class=\"button apriv-"
+"copy-btn\">Copy</button></div>"
+
+msgid " <span class=\"apriv-muted\">(límite general)</span>"
+msgstr " <span class=\"apriv-muted\">(default limit)</span>"
+
+msgid "Enviar enlace"
+msgstr "Send link"
+
+msgid ""
+"class=\"apriv-inline\" onsubmit=\"return confirm('El enlace actual dejará de"
+" funcionar. ¿Continuar?')\""
+msgstr ""
+"class=\"apriv-inline\" onsubmit=\"return confirm('The current link will stop"
+" working. Continue?')\""
+
+msgid "Nuevo enlace"
+msgstr "New link"
+
+msgid "Desactivar"
+msgstr "Disable"
+
+msgid "Activar"
+msgstr "Enable"
+
+msgid ""
+"class=\"apriv-inline\" onsubmit=\"return confirm('Se borrarán sus páginas y "
+"fotos, también las publicadas. ¿Seguro?')\""
+msgstr ""
+"class=\"apriv-inline\" onsubmit=\"return confirm('Their pages and photos "
+"will be deleted, including published ones. Are you sure?')\""
+
+msgid "Eliminar"
+msgstr "Delete"
+
+msgid ""
+"<p class=\"description\">Desactivar un enlace impide que esa persona edite o"
+" vea el álbum, pero sus páginas publicadas siguen en el álbum.</p></div>"
+msgstr ""
+"<p class=\"description\">Disabling a link stops that person from editing or "
+"viewing the album, but their published pages stay in the album.</p></div>"
+
+msgid "[%s] Tu enlace para participar en el álbum"
+msgstr "[%s] Your link to take part in the album"
+
+msgid ""
+"Te invitamos a preparar tu página del álbum «%s». Puedes subir fotos, "
+"colocarlas a tu gusto y escribir un comentario en cada una."
+msgstr ""
+"You are invited to create your page for the album “%s”. You can upload "
+"photos, arrange them as you like and write a comment on each one."
+
+msgid "Este es tu enlace personal (no lo compartas):"
+msgstr "This is your personal link (do not share it):"
+
+msgid "Cuando la tengas lista, pulsa «Enviar a revisión»."
+msgstr "When it is ready, click “Enviar a revisión” (Submit for review)."
+
+msgid "En uso: %d página"
+msgstr "In use: %d page"
+
+msgid "En uso: %d páginas"
+msgstr "In use: %d pages"
+
+msgid "Sin usar"
+msgstr "Unused"
+
+msgid "<div class=\"wrap apriv-admin\"><h1>Fondos</h1>"
+msgstr "<div class=\"wrap apriv-admin\"><h1>Backgrounds</h1>"
+
+msgid ""
+"<h2>Catálogo</h2><p>Estos fondos aparecen en el editor para que los "
+"colaboradores elijan uno. Conviene que sean apaisados (3:2), de unos 1800 × "
+"1200 px.</p>"
+msgstr ""
+"<h2>Catalogue</h2><p>These backgrounds appear in the editor so collaborators"
+" can pick one. Landscape images (3:2) of about 1800 × 1200 px work best.</p>"
+
+msgid "Subir fondos"
+msgstr "Upload backgrounds"
+
+msgid "Portadas de sección"
+msgstr "Section covers"
+
+msgid "<h2>Fondos subidos</h2>"
+msgstr "<h2>Uploaded backgrounds</h2>"
+
+msgid "<p>Nadie ha subido fondos propios todavía.</p>"
+msgstr "<p>Nobody has uploaded their own backgrounds yet.</p>"
+
+msgid ""
+"<p>Fondos que han subido los colaboradores (y los de las portadas de "
+"sección). Solo se pueden eliminar los que no usa ninguna página.</p>"
+msgstr ""
+"<p>Backgrounds uploaded by collaborators (and those of section covers). Only"
+" backgrounds not used by any page can be deleted.</p>"
+
+msgid "¿Eliminar los %d fondos subidos que no se usan?"
+msgstr "Delete the %d uploaded backgrounds that are not in use?"
+
+msgid "Eliminar los %d fondos sin usar"
+msgstr "Delete the %d unused backgrounds"
+
+msgid " <span class=\"apriv-muted\">No afecta al catálogo.</span></form>"
+msgstr " <span class=\"apriv-muted\">The catalogue is not affected.</span></form>"
+
+msgid "<div class=\"wrap apriv-admin\"><h1>Ajustes del álbum</h1>"
+msgstr "<div class=\"wrap apriv-admin\"><h1>Album settings</h1>"
+
+msgid ""
+"<tr><th><label for=\"apriv_title\">Título del álbum</label></th><td><input "
+"type=\"text\" id=\"apriv_title\" name=\"title\" class=\"regular-text\" "
+"value=\""
+msgstr ""
+"<tr><th><label for=\"apriv_title\">Album title</label></th><td><input "
+"type=\"text\" id=\"apriv_title\" name=\"title\" class=\"regular-text\" "
+"value=\""
+
+msgid "<tr><th><label for=\"apriv_recipient\">Destinatario</label></th><td>"
+msgstr "<tr><th><label for=\"apriv_recipient\">Recipient</label></th><td>"
+
+msgid "— Elige un usuario —"
+msgstr "— Choose a user —"
+
+msgid ""
+"<p class=\"description\">Usuario de WordPress que podrá ver el álbum. Si aún"
+" no tiene cuenta, créala en <a href=\""
+msgstr ""
+"<p class=\"description\">WordPress user who will be able to view the album. "
+"If they do not have an account yet, create it in <a href=\""
+
+msgid "\">Usuarios → Añadir nuevo</a> con el rol «Suscriptor».</p></td></tr>"
+msgstr "\">Users → Add New</a> with the “Subscriber” role.</p></td></tr>"
+
+msgid ""
+"<tr><th><label for=\"apriv_welcome\">Mensaje de "
+"bienvenida</label></th><td><textarea id=\"apriv_welcome\" name=\"welcome\" "
+"rows=\"4\" class=\"large-text\" placeholder=\"Ej.: Estamos preparando un "
+"álbum sorpresa para Marta. ¡Que no se entere! Tienes hasta el 20 de "
+"diciembre.\">"
+msgstr ""
+"<tr><th><label for=\"apriv_welcome\">Welcome "
+"message</label></th><td><textarea id=\"apriv_welcome\" name=\"welcome\" "
+"rows=\"4\" class=\"large-text\" placeholder=\"E.g.: We are preparing a "
+"surprise album for Marta. Don’t tell her! You have until 20 December.\">"
+
+msgid ""
+"</textarea><p class=\"description\">Opcional. Aparece al principio de la "
+"guía que ven los colaboradores al abrir su enlace (para qué es el álbum, "
+"fecha límite…). Deja una línea en blanco para separar "
+"párrafos.</p></td></tr>"
+msgstr ""
+"</textarea><p class=\"description\">Optional. Shown at the start of the "
+"guide collaborators see when they open their link (what the album is for, "
+"deadline…). Leave a blank line between paragraphs.</p></td></tr>"
+
+msgid ""
+"<tr><th><label for=\"apriv_notify\">Email de avisos</label></th><td><input "
+"type=\"email\" id=\"apriv_notify\" name=\"notify\" class=\"regular-text\" "
+"value=\""
+msgstr ""
+"<tr><th><label for=\"apriv_notify\">Notification "
+"email</label></th><td><input type=\"email\" id=\"apriv_notify\" "
+"name=\"notify\" class=\"regular-text\" value=\""
+
+msgid ""
+"\"><p class=\"description\">Aquí llegan los avisos de páginas pendientes de "
+"revisar.</p></td></tr>"
+msgstr ""
+"\"><p class=\"description\">Notifications about pages waiting for review are"
+" sent here.</p></td></tr>"
+
+msgid ""
+"<tr><th><label for=\"apriv_max\">Páginas por "
+"colaborador</label></th><td><input type=\"number\" id=\"apriv_max\" "
+"name=\"max_pages\" min=\"1\" max=\"10\" value=\""
+msgstr ""
+"<tr><th><label for=\"apriv_max\">Pages per "
+"collaborator</label></th><td><input type=\"number\" id=\"apriv_max\" "
+"name=\"max_pages\" min=\"1\" max=\"10\" value=\""
+
+msgid "Página del editor"
+msgstr "Editor page"
+
+msgid "Página del álbum"
+msgstr "Album page"
+
+msgid "— Ninguna —"
+msgstr "— None —"
+
+msgid "<p class=\"description\">Debe contener el shortcode <code>"
+msgstr "<p class=\"description\">Must contain the shortcode <code>"
+
+msgid "<tr><th colspan=\"2\"><h2 style=\"margin:0\">Portada del álbum</h2></th></tr>"
+msgstr "<tr><th colspan=\"2\"><h2 style=\"margin:0\">Album cover</h2></th></tr>"
+
+msgid "<tr><th>Estilo de portada</th><td><fieldset>"
+msgstr "<tr><th>Cover style</th><td><fieldset>"
+
+msgid "Collage automático con fotos del álbum, el título y la dedicatoria"
+msgstr ""
+"Automatic collage with photos from the album, the title and the dedication"
+
+msgid "Una imagen propia a toda la portada, con el título encima"
+msgstr "A full-cover image of your own, with the title on top"
+
+msgid "Solo título y dedicatoria, sobre papel"
+msgstr "Title and dedication only, on paper"
+
+msgid ""
+"<tr><th><label "
+"for=\"apriv_cover_text\">Dedicatoria</label></th><td><textarea "
+"id=\"apriv_cover_text\" name=\"cover_text\" rows=\"3\" class=\"large-text\" "
+"placeholder=\"Ej.: Para Marta, con todo nuestro cariño\">"
+msgstr ""
+"<tr><th><label for=\"apriv_cover_text\">Dedication</label></th><td><textarea"
+" id=\"apriv_cover_text\" name=\"cover_text\" rows=\"3\" class=\"large-text\""
+" placeholder=\"E.g.: For Marta, with all our love\">"
+
+msgid ""
+"</textarea><p class=\"description\">Aparece bajo el título, en letra "
+"manuscrita.</p></td></tr>"
+msgstr ""
+"</textarea><p class=\"description\">Shown under the title, in "
+"handwriting.</p></td></tr>"
+
+msgid ""
+"<tr><th><label for=\"apriv_cover_image\">Imagen de portada</label></th><td>"
+msgstr "<tr><th><label for=\"apriv_cover_image\">Cover image</label></th><td>"
+
+msgid ""
+"<label><input type=\"checkbox\" name=\"remove_cover\" value=\"1\"> Quitar "
+"esta imagen</label><br>"
+msgstr ""
+"<label><input type=\"checkbox\" name=\"remove_cover\" value=\"1\"> Remove "
+"this image</label><br>"
+
+msgid ""
+"<input type=\"file\" id=\"apriv_cover_image\" name=\"cover_image\" "
+"accept=\"image/jpeg,image/png,image/webp\"><p class=\"description\">Para el "
+"estilo «imagen propia». Mejor apaisada (3:2), de unos 2400 × 1600 "
+"px.</p></td></tr>"
+msgstr ""
+"<input type=\"file\" id=\"apriv_cover_image\" name=\"cover_image\" "
+"accept=\"image/jpeg,image/png,image/webp\"><p class=\"description\">For the "
+"“image of your own” style. Preferably landscape (3:2), about 2400 × 1600 "
+"px.</p></td></tr>"
+
+msgid ""
+"<tr><th colspan=\"2\"><h2 style=\"margin:0\">Corrector "
+"ortográfico</h2></th></tr>"
+msgstr "<tr><th colspan=\"2\"><h2 style=\"margin:0\">Spell checker</h2></th></tr>"
+
+msgid ""
+"<tr><th>Revisar ortografía</th><td><label><input type=\"checkbox\" "
+"name=\"lt_enabled\" value=\"1\" "
+msgstr ""
+"<tr><th>Check spelling</th><td><label><input type=\"checkbox\" "
+"name=\"lt_enabled\" value=\"1\" "
+
+msgid "> Mostrar el botón «Revisar ortografía» en Revisión</label>"
+msgstr "> Show the “Check spelling” button in Review</label>"
+
+msgid ""
+"<p class=\"description\">Usa <strong>LanguageTool</strong>: detecta faltas, "
+"tildes, concordancias y puntuación. Al pulsar el botón, los textos de esa "
+"página (solo los textos, nunca las fotos) se envían al servidor de abajo "
+"para revisarlos. El servicio público es gratuito, con un límite de unas 20 "
+"revisiones por minuto.</p></td></tr>"
+msgstr ""
+"<p class=\"description\">Uses <strong>LanguageTool</strong>: finds spelling "
+"mistakes, missing accents, agreement and punctuation errors. When you click "
+"the button, the texts of that page (only the texts, never the photos) are "
+"sent to the server below to be checked. The public service is free, with a "
+"limit of about 20 checks per minute.</p></td></tr>"
+
+msgid ""
+"<tr><th><label for=\"apriv_lt_url\">Servidor</label></th><td><input "
+"type=\"url\" id=\"apriv_lt_url\" name=\"lt_url\" class=\"regular-text\" "
+"value=\""
+msgstr ""
+"<tr><th><label for=\"apriv_lt_url\">Server</label></th><td><input "
+"type=\"url\" id=\"apriv_lt_url\" name=\"lt_url\" class=\"regular-text\" "
+"value=\""
+
+msgid ""
+"\"><p class=\"description\">Déjalo como está para usar el servicio público. "
+"Si algún día instalas LanguageTool en tu propio servidor, pon aquí su "
+"dirección (…/v2/check) y los textos no saldrán de tu casa.</p></td></tr>"
+msgstr ""
+"\"><p class=\"description\">Leave it as it is to use the public service. If "
+"you ever install LanguageTool on your own server, enter its address here "
+"(…/v2/check) and the texts will not leave your home.</p></td></tr>"
+
+msgid ""
+"<tr><th colspan=\"2\"><h2 style=\"margin:0\">Visor: pase automático y "
+"música</h2></th></tr>"
+msgstr ""
+"<tr><th colspan=\"2\"><h2 style=\"margin:0\">Viewer: slideshow and "
+"music</h2></th></tr>"
+
+msgid ""
+"<tr><th><label for=\"apriv_slide\">Segundos por "
+"página</label></th><td><input type=\"number\" id=\"apriv_slide\" "
+"name=\"slide_seconds\" min=\"3\" max=\"60\" value=\""
+msgstr ""
+"<tr><th><label for=\"apriv_slide\">Seconds per page</label></th><td><input "
+"type=\"number\" id=\"apriv_slide\" name=\"slide_seconds\" min=\"3\" "
+"max=\"60\" value=\""
+
+msgid ""
+"\"> <span class=\"description\">en el pase automático (botón ▶ Reproducir "
+"del visor).</span></td></tr>"
+msgstr ""
+"\"> <span class=\"description\">in the slideshow (▶ Play button in the "
+"viewer).</span></td></tr>"
+
+msgid "<tr><th>Música</th><td>"
+msgstr "<tr><th>Music</th><td>"
+
+msgid "<li><input type=\"text\" name=\"music_title["
+msgstr ""
+
+msgid "<label><input type=\"checkbox\" name=\"music_delete[]\" value=\""
+msgstr ""
+
+msgid "\"> Quitar</label></li>"
+msgstr "\"> Remove</label></li>"
+
+msgid "<p class=\"description\">Aún no hay canciones.</p>"
+msgstr "<p class=\"description\">No songs yet.</p>"
+
+msgid ""
+"<p><input type=\"file\" name=\"music_files[]\" "
+"accept=\".mp3,.m4a,.aac,.ogg,.oga,audio/*\" multiple> <span "
+"class=\"description\">MP3, M4A, AAC u OGG. Suenan en orden y en bucle. "
+"Tamaño máximo por archivo en este servidor: "
+msgstr ""
+"<p><input type=\"file\" name=\"music_files[]\" "
+"accept=\".mp3,.m4a,.aac,.ogg,.oga,audio/*\" multiple> <span "
+"class=\"description\">MP3, M4A, AAC or OGG. They play in order and loop. "
+"Maximum size per file on this server: "
+
+msgid ""
+"> Empezar a sonar al abrir el álbum (cada persona puede silenciarla con el "
+"botón 🎵)</label>"
+msgstr ""
+"> Start playing when the album opens (anyone can mute it with the 🎵 "
+"button)</label>"
+
+msgid ""
+"<p class=\"description\">Usa solo música que puedas compartir (tuya, con "
+"licencia libre o comprada para uso personal): el álbum es privado, pero la "
+"estás distribuyendo a los invitados.</p>"
+msgstr ""
+"<p class=\"description\">Only use music you are allowed to share (your own, "
+"freely licensed or bought for personal use): the album is private, but you "
+"are distributing it to your guests.</p>"
+
+msgid ""
+"<tr><th>Autor de cada página</th><td><label><input type=\"checkbox\" "
+"name=\"show_authors\" value=\"1\" "
+msgstr ""
+"<tr><th>Author of each page</th><td><label><input type=\"checkbox\" "
+"name=\"show_authors\" value=\"1\" "
+
+msgid ""
+"> Mostrar en el visor de quién es la página que se está "
+"viendo</label></td></tr>"
+msgstr "> Show in the viewer who made the page being viewed</label></td></tr>"
+
+msgid ""
+"<tr><th>Desinstalación</th><td><label><input type=\"checkbox\" "
+"name=\"delete_data\" value=\"1\" "
+msgstr ""
+"<tr><th>Uninstall</th><td><label><input type=\"checkbox\" "
+"name=\"delete_data\" value=\"1\" "
+
+msgid ""
+"> Borrar todas las fotos y datos del álbum al desinstalar el "
+"plugin</label></td></tr>"
+msgstr ""
+"> Delete all album photos and data when the plugin is "
+"uninstalled</label></td></tr>"
+
+msgid "Guardar ajustes"
+msgstr "Save settings"
+
+msgid "Crear las páginas automáticamente"
+msgstr "Create the pages automatically"
+
+msgid "Exportar y copia de seguridad"
+msgstr "Export and backup"
+
+msgid "Exportar"
+msgstr "Export"
+
+msgid ""
+"<div class=\"wrap apriv-admin apriv-export\"><h1>Exportar y copia de "
+"seguridad</h1>"
+msgstr "<div class=\"wrap apriv-admin apriv-export\"><h1>Export and backup</h1>"
+
+msgid ""
+"<div class=\"notice notice-success is-dismissible\"><p>Álbum restaurado "
+"desde la copia de seguridad.</p></div>"
+msgstr ""
+"<div class=\"notice notice-success is-dismissible\"><p>Album restored from "
+"the backup.</p></div>"
+
+msgid "<div class=\"apriv-card\"><h2>📕 PDF o imágenes para imprimir</h2>"
+msgstr "<div class=\"apriv-card\"><h2>📕 PDF or images for printing</h2>"
+
+msgid "<p>Genera el álbum publicado ("
+msgstr "<p>Generates the published album ("
+
+msgid ""
+" páginas, más la portada y las portadas de sección) en tu navegador. Puede "
+"tardar un par de minutos; no cierres la pestaña mientras tanto.</p>"
+msgstr ""
+" pages, plus the cover and section covers) in your browser. It may take a "
+"couple of minutes; do not close the tab in the meantime.</p>"
+
+msgid "<p><label>Formato <select class=\"apriv-exp-size\">"
+msgstr "<p><label>Format <select class=\"apriv-exp-size\">"
+
+msgid "<option value=\"book\">Fotolibro 30 × 20 cm (3:2, sin bordes)</option>"
+msgstr "<option value=\"book\">Photo book 30 × 20 cm (3:2, borderless)</option>"
+
+msgid "<option value=\"a4\">A4 apaisado (con margen blanco)</option>"
+msgstr "<option value=\"a4\">A4 landscape (with white margin)</option>"
+
+msgid "<option value=\"screen\">Pantalla (1800 × 1200 px)</option>"
+msgstr "<option value=\"screen\">Screen (1800 × 1200 px)</option>"
+
+msgid ""
+"</select></label> &nbsp; <label>Calidad <select class=\"apriv-exp-"
+"quality\"><option value=\"2\">Alta (2400 px de ancho)</option><option "
+"value=\"1.5\">Media (1800 px, archivo más ligero)</option><option "
+"value=\"3\">Máxima para imprenta (3600 px)</option></select></label></p>"
+msgstr ""
+"</select></label> &nbsp; <label>Quality <select class=\"apriv-exp-"
+"quality\"><option value=\"2\">High (2400 px wide)</option><option "
+"value=\"1.5\">Medium (1800 px, smaller file)</option><option "
+"value=\"3\">Maximum for professional printing (3600 "
+"px)</option></select></label></p>"
+
+msgid ""
+"<p><label><input type=\"checkbox\" class=\"apriv-exp-covers\" checked> "
+"Incluir la portada y las portadas de sección</label></p>"
+msgstr ""
+"<p><label><input type=\"checkbox\" class=\"apriv-exp-covers\" checked> "
+"Include the cover and section covers</label></p>"
+
+msgid ""
+"<p><button type=\"button\" class=\"button button-primary apriv-exp-"
+"pdf\">Descargar PDF</button> <button type=\"button\" class=\"button apriv-"
+"exp-jpg\">Descargar JPG de cada página (.zip)</button></p>"
+msgstr ""
+"<p><button type=\"button\" class=\"button button-primary apriv-exp-"
+"pdf\">Download PDF</button> <button type=\"button\" class=\"button apriv-"
+"exp-jpg\">Download a JPG of each page (.zip)</button></p>"
+
+msgid "<div class=\"apriv-card\"><h2>💾 Álbum para ver sin conexión</h2>"
+msgstr "<div class=\"apriv-card\"><h2>💾 Album to view offline</h2>"
+
+msgid ""
+"<p>Un .zip con el mismo visor de la web y todas las fotos. Se descomprime y "
+"se abre <code>index.html</code> con doble clic: funciona sin internet y sin "
+"WordPress (ideal para un USB o para guardarlo en el ordenador).</p>"
+msgstr ""
+"<p>A .zip with the same viewer as the website and all the photos. Unzip it "
+"and double-click <code>index.html</code>: it works without internet and "
+"without WordPress (ideal for a USB stick or keeping on your computer).</p>"
+
+msgid "Descargar álbum sin conexión (.zip)"
+msgstr "Download offline album (.zip)"
+
+msgid "<div class=\"apriv-card\"><h2>🛟 Copia de seguridad</h2>"
+msgstr "<div class=\"apriv-card\"><h2>🛟 Backup</h2>"
+
+msgid ""
+"<p>Todo el álbum en un .zip: colaboradores (con sus enlaces), páginas "
+"(borradores y publicadas), secciones, fondos, fotos y ajustes. Guárdalo en "
+"un lugar seguro.</p>"
+msgstr ""
+"<p>The whole album in a .zip: collaborators (with their links), pages "
+"(drafts and published), sections, backgrounds, photos and settings. Keep it "
+"somewhere safe.</p>"
+
+msgid "Descargar copia de seguridad"
+msgstr "Download backup"
+
+msgid ""
+"<h3>Restaurar</h3><p><strong>Atención:</strong> restaurar sustituye "
+"<em>todo</em> el álbum actual por el de la copia. Si no estás seguro, "
+"descarga antes una copia del estado actual.</p>"
+msgstr ""
+"<h3>Restore</h3><p><strong>Warning:</strong> restoring replaces the "
+"<em>whole</em> current album with the one in the backup. If you are not "
+"sure, download a backup of the current state first.</p>"
+
+msgid ""
+"<input type=\"file\" accept=\".zip,application/zip\" class=\"apriv-restore-"
+"file\"> <button type=\"button\" class=\"button apriv-restore-go\">Restaurar "
+"desde la copia</button> <span class=\"apriv-restore-status\"></span></div>"
+msgstr ""
+"<input type=\"file\" accept=\".zip,application/zip\" class=\"apriv-restore-"
+"file\"> <button type=\"button\" class=\"button apriv-restore-go\">Restore "
+"from backup</button> <span class=\"apriv-restore-status\"></span></div>"
+
+msgid "El servidor no tiene la extensión ZIP de PHP."
+msgstr "The server does not have the PHP ZIP extension."
+
+msgid "No se ha podido crear el archivo."
+msgstr "The file could not be created."
+
+msgid "Identificador de subida no válido."
+msgstr "Invalid upload identifier."
+
+msgid "El archivo no es un ZIP válido."
+msgstr "The file is not a valid ZIP."
+
+msgid "Este ZIP no es una copia de seguridad del álbum."
+msgstr "This ZIP is not an album backup."
+
+msgid "La copia está incompleta (falta "
+msgstr "The backup is incomplete (missing "
+
+msgid "Automático"
+msgstr "Automatic"
+
+msgid "Idioma del panel"
+msgstr "Panel language"
+
+msgid "El paquete supera el tamaño máximo de subida del servidor ("
+msgstr "The package exceeds the server’s maximum upload size ("
+
+msgid "No se ha recibido el paquete."
+msgstr "The package was not received."
+
+msgid "No es un archivo ZIP válido."
+msgstr "It is not a valid ZIP file."
+
+msgid "El ZIP no contiene una página del álbum (page.json)."
+msgstr "The ZIP does not contain an album page (page.json)."
+
+msgid "Demasiadas imágenes en una sola página."
+msgstr "Too many images on a single page."
+
+msgid "Falta la imagen «"
+msgstr "Image “"
+
+msgid "» en el paquete."
+msgstr "” is missing from the package."
+
+msgid "Organizar el álbum"
+msgstr "Organise the album"
+
+msgid "Organizar"
+msgstr "Organise"
+
+msgid "<div class=\"wrap apriv-admin apriv-org\"><h1>Organizar el álbum</h1>"
+msgstr "<div class=\"wrap apriv-admin apriv-org\"><h1>Organise the album</h1>"
+
+msgid ""
+"<p class=\"description\">Crea secciones, ponles una portada intermedia y "
+"coloca las páginas publicadas arrastrándolas (o con las flechas y el "
+"desplegable). Las secciones sin páginas no se muestran en el álbum. Las "
+"páginas que apruebes a partir de ahora llegan a «Sin sección».</p>"
+msgstr ""
+"<p class=\"description\">Create sections, give them an intermediate cover "
+"and arrange the published pages by dragging them (or with the arrows and the"
+" drop-down). Sections without pages are not shown in the album. Pages you "
+"approve from now on go to “No section”.</p>"
+
+msgid ""
+"<details class=\"apriv-org-import\"><summary>📦 Importar páginas desde "
+"paquetes ZIP</summary>"
+msgstr ""
+"<details class=\"apriv-org-import\"><summary>📦 Import pages from ZIP "
+"packages</summary>"
+
+msgid ""
+"<p class=\"description\">Selecciona uno o varios paquetes (.zip, una página "
+"cada uno). Entran ya publicados, a nombre del autor indicado y dentro de la "
+"sección indicada (se crean si no existen). Si vuelves a importar el mismo "
+"paquete, se sustituye la página en vez de duplicarla. Tamaño máximo por "
+"paquete en este servidor: <strong>"
+msgstr ""
+"<p class=\"description\">Select one or more packages (.zip, one page each). "
+"They are imported already published, under the given author and inside the "
+"given section (created if they do not exist). If you import the same package"
+" again, the page is replaced instead of duplicated. Maximum size per package"
+" on this server: <strong>"
+
+msgid ""
+"<p><label>Autor <input type=\"text\" class=\"apriv-imp-author\" "
+"value=\"Óscar\"></label> &nbsp; <label>Sección <input type=\"text\" "
+"class=\"apriv-imp-section\" value=\"Viajes\"></label></p>"
+msgstr ""
+"<p><label>Author <input type=\"text\" class=\"apriv-imp-author\" "
+"value=\"Óscar\"></label> &nbsp; <label>Section <input type=\"text\" "
+"class=\"apriv-imp-section\" value=\"Viajes\"></label></p>"
+
+msgid ""
+"<p><input type=\"file\" class=\"apriv-imp-files\" "
+"accept=\".zip,application/zip\" multiple> <button type=\"button\" "
+"class=\"button button-primary apriv-imp-go\">Importar</button></p>"
+msgstr ""
+"<p><input type=\"file\" class=\"apriv-imp-files\" "
+"accept=\".zip,application/zip\" multiple> <button type=\"button\" "
+"class=\"button button-primary apriv-imp-go\">Import</button></p>"
+
+msgid ""
+"<div class=\"apriv-org-add\"><input type=\"text\" name=\"new_section\" "
+"placeholder=\"Nombre de la nueva sección (p. ej. «La familia»)\" "
+"class=\"regular-text\"> "
+msgstr ""
+"<div class=\"apriv-org-add\"><input type=\"text\" name=\"new_section\" "
+"placeholder=\"Name of the new section (e.g. “Family”)\" class=\"regular-"
+"text\"> "
+
+msgid ""
+"<button type=\"submit\" name=\"do\" value=\"add\" class=\"button\">Añadir "
+"sección</button></div>"
+msgstr ""
+"<button type=\"submit\" name=\"do\" value=\"add\" class=\"button\">Add "
+"section</button></div>"
+
+msgid ""
+"<div class=\"apriv-org-section apriv-org-unassigned\" data-id=\"0\"><div "
+"class=\"apriv-org-head\"><h2>Sin sección</h2><span class=\"apriv-muted\">Se "
+"muestran al final del álbum, sin portada intermedia.</span></div>"
+msgstr ""
+"<div class=\"apriv-org-section apriv-org-unassigned\" data-id=\"0\"><div "
+"class=\"apriv-org-head\"><h2>No section</h2><span class=\"apriv-"
+"muted\">Shown at the end of the album, without an intermediate "
+"cover.</span></div>"
+
+msgid ""
+"<p class=\"submit apriv-org-save\"><button type=\"submit\" name=\"do\" "
+"value=\"save\" class=\"button button-primary button-hero\">Guardar "
+"organización</button></p>"
+msgstr ""
+"<p class=\"submit apriv-org-save\"><button type=\"submit\" name=\"do\" "
+"value=\"save\" class=\"button button-primary button-hero\">Save "
+"organisation</button></p>"
+
+msgid "Organización guardada."
+msgstr "Organisation saved."
+
+msgid "Sección añadida."
+msgstr "Section added."
+
+msgid "Sección eliminada; sus páginas han pasado a «Sin sección»."
+msgstr "Section deleted; its pages have moved to “No section”."
+
+msgid ""
+"No se ha podido guardar la imagen de portada. Usa JPG, PNG o WEBP de menos "
+"de 10 MB."
+msgstr "The cover image could not be saved. Use JPG, PNG or WEBP under 10 MB."
+
+msgid ""
+"<span class=\"apriv-org-grip\" title=\"Arrastra para mover la "
+"sección\">⠿</span>"
+msgstr "<span class=\"apriv-org-grip\" title=\"Drag to move the section\">⠿</span>"
+
+msgid "<input type=\"text\" class=\"apriv-org-title\" name=\""
+msgstr ""
+
+msgid "[title]\" value=\""
+msgstr ""
+
+msgid "\" placeholder=\"Nombre de la sección\">"
+msgstr "\" placeholder=\"Section name\">"
+
+msgid " página"
+msgstr " page"
+
+msgid " páginas"
+msgstr " pages"
+
+msgid ""
+"<span class=\"apriv-org-sec-tools\"><button type=\"button\" class=\"button "
+"button-small apriv-sec-up\" title=\"Subir sección\">↑</button> <button "
+"type=\"button\" class=\"button button-small apriv-sec-down\" title=\"Bajar "
+"sección\">↓</button> "
+msgstr ""
+"<span class=\"apriv-org-sec-tools\"><button type=\"button\" class=\"button "
+"button-small apriv-sec-up\" title=\"Move section up\">↑</button> <button "
+"type=\"button\" class=\"button button-small apriv-sec-down\" title=\"Move "
+"section down\">↓</button> "
+
+msgid ""
+"\" class=\"button button-small button-link-delete\" onclick=\"return "
+"confirm('¿Eliminar la sección? Sus páginas no se borran: pasan a «Sin "
+"sección».')\">Eliminar</button></span>"
+msgstr ""
+"\" class=\"button button-small button-link-delete\" onclick=\"return "
+"confirm('Delete the section? Its pages are not deleted: they move to “No "
+"section”.')\">Delete</button></span>"
+
+msgid ""
+"<div class=\"apriv-org-cover\"><div class=\"apriv-org-cover-"
+"fields\"><strong>Portada intermedia</strong><div class=\"apriv-org-styles\">"
+msgstr ""
+"<div class=\"apriv-org-cover\"><div class=\"apriv-org-cover-"
+"fields\"><strong>Intermediate cover</strong><div class=\"apriv-org-styles\">"
+
+msgid "<textarea name=\""
+msgstr ""
+
+msgid ""
+"[text]\" rows=\"2\" class=\"large-text\" placeholder=\"Texto bajo el título "
+"(opcional). En «Diseño en el editor» no se usa.\">"
+msgstr ""
+"[text]\" rows=\"2\" class=\"large-text\" placeholder=\"Text under the title "
+"(optional). Not used with “Design in the editor”.\">"
+
+msgid "</textarea>"
+msgstr ""
+
+msgid "[remove_img]\" value=\"1\"> Quitar imagen</label><br>"
+msgstr "[remove_img]\" value=\"1\"> Remove image</label><br>"
+
+msgid ""
+"\" accept=\"image/jpeg,image/png,image/webp\"> <span class=\"apriv-"
+"muted\">Apaisada, ~2400 × 1600 px. El título y el texto van "
+"encima.</span></div>"
+msgstr ""
+"\" accept=\"image/jpeg,image/png,image/webp\"> <span class=\"apriv-"
+"muted\">Landscape, ~2400 × 1600 px. The title and text go on "
+"top.</span></div>"
+
+msgid ""
+"\" class=\"button\">✏️ Diseñar la portada</button> <span class=\"apriv-"
+"muted\">Guarda los cambios y abre el editor con fotos, textos y "
+"fondo.</span></div>"
+msgstr ""
+"\" class=\"button\">✏️ Design the cover</button> <span class=\"apriv-"
+"muted\">Saves your changes and opens the editor with photos, texts and "
+"background.</span></div>"
+
+msgid ""
+" <span class=\"apriv-badge\" title=\"El colaborador tiene cambios sin "
+"aprobar\">cambios</span>"
+msgstr ""
+" <span class=\"apriv-badge\" title=\"The collaborator has unapproved "
+"changes\">changes</span>"
+
+msgid "\">✏️ Editar</a>"
+msgstr "\">✏️ Edit</a>"
+
+msgid ""
+"<button type=\"button\" class=\"button button-small apriv-pg-up\" "
+"title=\"Antes\">←</button>"
+msgstr ""
+"<button type=\"button\" class=\"button button-small apriv-pg-up\" "
+"title=\"Earlier\">←</button>"
+
+msgid "<select class=\"apriv-pg-sec\" title=\"Mover a otra sección\">"
+msgstr "<select class=\"apriv-pg-sec\" title=\"Move to another section\">"
+
+msgid "(sin nombre)"
+msgstr "(no name)"
+
+msgid ">Sin sección</option></select>"
+msgstr ">No section</option></select>"
+
+msgid ""
+"<button type=\"button\" class=\"button button-small apriv-pg-down\" "
+"title=\"Después\">→</button>"
+msgstr ""
+"<button type=\"button\" class=\"button button-small apriv-pg-down\" "
+"title=\"Later\">→</button>"
+
+msgid "<li class=\"apriv-org-empty\">Arrastra páginas aquí</li>"
+msgstr "<li class=\"apriv-org-empty\">Drag pages here</li>"
+
+msgid "\">← Volver a Organizar</a></p>"
+msgstr "\">← Back to Organise</a></p>"
+
+msgid "<p>Sección no encontrada.</p></div>"
+msgstr "<p>Section not found.</p></div>"
+
+msgid "<h1>Portada de la sección «"
+msgstr "<h1>Cover of the section “"
+
+msgid ""
+"Diseña la portada como una página más: fotos, textos y fondo. Se guarda "
+"sola."
+msgstr ""
+"Design the cover like any other page: photos, texts and background. It saves"
+" automatically."
+
+msgid "← Volver a Organizar"
+msgstr "← Back to Organise"
+
+msgid ""
+"<div id=\"apriv-editor\" class=\"apriv apriv-editor\"><p class=\"apriv-"
+"loading\">Cargando…</p></div>"
+msgstr ""
+"<div id=\"apriv-editor\" class=\"apriv apriv-editor\"><p class=\"apriv-"
+"loading\">Loading…</p></div>"
+
+msgid "Nueva sección"
+msgstr "New section"
+
+msgid "Páginas del álbum"
+msgstr "Album pages"
+
+msgid "Páginas"
+msgstr "Pages"
+
+msgid "Página no encontrada."
+msgstr "Page not found."
+
+msgid "<div class=\"wrap apriv-admin\"><h1>Páginas del álbum</h1>"
+msgstr "<div class=\"wrap apriv-admin\"><h1>Album pages</h1>"
+
+msgid ""
+"<p class=\"description\">Todas las páginas de todos los colaboradores. Como "
+"administrador puedes editar cualquiera: lo que guardes se publica "
+"directamente en el álbum.</p>"
+msgstr ""
+"<p class=\"description\">All pages from all collaborators. As an "
+"administrator you can edit any of them: whatever you save is published "
+"straight to the album.</p>"
+
+msgid ""
+"<div class=\"notice notice-warning is-dismissible\"><p>Ese colaborador ya "
+"tiene todas las páginas que le permite su límite. Puedes subirlo en <a "
+"href=\""
+msgstr ""
+"<div class=\"notice notice-warning is-dismissible\"><p>That collaborator "
+"already has all the pages their limit allows. You can raise it in <a href=\""
+
+msgid "\">Colaboradores → Editar</a>.</p></div>"
+msgstr "\">Collaborators → Edit</a>.</p></div>"
+
+msgid "%1$d de %2$d"
+msgstr "%1$d of %2$d"
+
+msgid " disabled title=\"Ha llegado a su límite de páginas\""
+msgstr " disabled title=\"Page limit reached\""
+
+msgid ">＋ Nueva página</button></form></h2><div class=\"apriv-grid\">"
+msgstr ">＋ New page</button></form></h2><div class=\"apriv-grid\">"
+
+msgid "<p class=\"apriv-muted\">Sin páginas todavía.</p>"
+msgstr "<p class=\"apriv-muted\">No pages yet.</p>"
+
+msgid "<p><strong>Página "
+msgstr "<p><strong>Page "
+
+msgid "\">✏️ Editar</a></div>"
+msgstr "\">✏️ Edit</a></div>"
+
+msgid "<p>Todavía no hay páginas.</p>"
+msgstr "<p>No pages yet.</p>"
+
+msgid "\">← Volver a Páginas</a></p>"
+msgstr "\">← Back to Pages</a></p>"
+
+msgid "<p>Página no encontrada.</p></div>"
+msgstr "<p>Page not found.</p></div>"
+
+msgid "Página %1$d de %2$s"
+msgstr "Page %1$d by %2$s"
+
+msgid "El colaborador"
+msgstr "The collaborator"
+
+msgid ""
+" tiene cambios en esta página que aún no has aprobado. Aquí editas la "
+"versión publicada; si guardas, se descartan sus cambios pendientes. Si "
+"prefieres verlos antes, ve a <a href=\""
+msgstr ""
+" has changes to this page that you have not approved yet. Here you edit the "
+"published version; if you save, their pending changes are discarded. If you "
+"would rather see them first, go to <a href=\""
+
+msgid "\">Revisión</a>.</p></div>"
+msgstr "\">Review</a>.</p></div>"
+
+msgid ""
+"<div class=\"notice notice-info\"><p>Esta página aún no está publicada. Si "
+"la guardas desde aquí, quedará publicada en el álbum.</p></div>"
+msgstr ""
+"<div class=\"notice notice-info\"><p>This page is not published yet. If you "
+"save it from here, it will be published in the album.</p></div>"
+
+msgid ""
+"Editas como administrador: los cambios se guardan solos y se publican en el "
+"álbum."
+msgstr ""
+"You are editing as administrator: changes save automatically and are "
+"published in the album."
+
+msgid "← Volver a Páginas"
+msgstr "← Back to Pages"
+
+msgid "[%1$s] %2$s ha enviado una página para revisar"
+msgstr "[%1$s] %2$s has submitted a page for review"
+
+msgid "%1$s ha enviado una página del álbum «%2$s»."
+msgstr "%1$s has submitted a page for the album “%2$s”."
+
+msgid "Puedes revisarla aquí:"
+msgstr "You can review it here:"
+
+msgid " · cambios pendientes"
+msgstr " · pending changes"
+
+msgid " · página pendiente de revisión"
+msgstr " · page pending review"
+
+msgid " · página "
+msgstr " · page "
+
+msgid " del álbum"
+msgstr " of the album"
+
+msgid "Portada y textos generales"
+msgstr "Cover and general texts"
+
+msgid "Sección «"
+msgstr "Section “"
+
+msgid "» · portada"
+msgstr "” · cover"
+
+msgid "Título"
+msgstr "Title"
+
+msgid "Texto"
+msgstr "Text"
+
+msgid "Diseño"
+msgstr "Design"
+
+msgid "No se ha podido contactar con el corrector: "
+msgstr "Could not reach the spell checker: "
+
+msgid ""
+"El corrector gratuito admite pocas revisiones por minuto. Espera un momento "
+"y vuelve a probar."
+msgstr ""
+"The free spell checker only allows a few checks per minute. Please wait a "
+"moment and try again."
+
+msgid "El corrector ha respondido con un error ("
+msgstr "The spell checker returned an error ("
+
+msgid "El corrector está desactivado en Ajustes."
+msgstr "The spell checker is disabled in Settings."
+
+msgid "Ese texto ha cambiado desde la revisión. Vuelve a revisar."
+msgstr "That text has changed since it was checked. Please check again."
+
+msgid "Página aprobada y publicada en el álbum."
+msgstr "Page approved and published in the album."
+
+msgid "No has marcado ninguna página."
+msgstr "You have not selected any page."
+
+msgid "Página devuelta al colaborador con tu comentario."
+msgstr "Page returned to the collaborator with your comment."
+
+msgid "Página retirada del álbum."
+msgstr "Page removed from the album."
+
+msgid ""
+"El colaborador ha modificado la página mientras la revisabas. Vuelve a "
+"mirarla antes de aprobar."
+msgstr ""
+"The collaborator changed the page while you were reviewing it. Look at it "
+"again before approving."
+
+msgid "Colaborador añadido. Copia su enlace y envíaselo."
+msgstr "Collaborator added. Copy their link and send it to them."
+
+msgid "Datos del colaborador actualizados. Su enlace sigue siendo el mismo."
+msgstr "Collaborator details updated. Their link stays the same."
+
+msgid "Enlace regenerado. El anterior ya no funciona."
+msgstr "Link regenerated. The previous one no longer works."
+
+msgid "Estado del enlace actualizado."
+msgstr "Link status updated."
+
+msgid "Colaborador eliminado junto con sus páginas y fotos."
+msgstr "Collaborator deleted together with their pages and photos."
+
+msgid "Enlace enviado por email."
+msgstr "Link sent by email."
+
+msgid ""
+"No se ha podido enviar el email (revisa que WordPress pueda enviar correo)."
+msgstr "The email could not be sent (check that WordPress can send mail)."
+
+msgid "Fondos añadidos al catálogo."
+msgstr "Backgrounds added to the catalogue."
+
+msgid "Fondo eliminado."
+msgstr "Background deleted."
+
+msgid "Ese fondo lo usa alguna página; no se puede eliminar."
+msgstr "That background is used by a page; it cannot be deleted."
+
+msgid "Fondos sin usar eliminados."
+msgstr "Unused backgrounds deleted."
+
+msgid ""
+"Ajustes guardados, pero alguna canción no se ha podido subir (formato no "
+"admitido o demasiado grande para el servidor)."
+msgstr ""
+"Settings saved, but some songs could not be uploaded (unsupported format or "
+"too large for the server)."
+
+msgid "Ajustes guardados."
+msgstr "Settings saved."
+
+msgid "Páginas creadas."
+msgstr "Pages created."
+
+msgid "Algo no ha ido bien. Inténtalo de nuevo."
+msgstr "Something went wrong. Please try again."
+
+msgid "Título y texto"
+msgstr "Title and text"
+
+msgid "Imagen propia"
+msgstr "Image of your own"
+
+msgid "Diseño en el editor"
+msgstr "Design in the editor"
+
+msgid "Portada · título del álbum"
+msgstr "Cover · album title"
+
+msgid "Portada · dedicatoria"
+msgstr "Cover · dedication"
+
+msgid "Editor · mensaje de bienvenida a los colaboradores"
+msgstr "Editor · welcome message for collaborators"
+
+msgid "¡Copiado!"
+msgstr "Copied!"
+
+msgid "Copiar"
+msgstr "Copy"
+
+msgid "Aprobar la marcada"
+msgstr "Approve selected page"
+
+msgid "Aprobar las %1 marcadas"
+msgstr "Approve the %1 selected"
+
+msgid "Marca las páginas que quieras aprobar."
+msgstr "Select the pages you want to approve."
+
+msgid "¿Aprobar y publicar esta página?"
+msgstr "Approve and publish this page?"
+
+msgid "¿Aprobar y publicar estas %1 páginas?"
+msgstr "Approve and publish these %1 pages?"
+
+msgid "Error"
+msgstr "Error"
+
+msgid "abrir"
+msgstr "open"
+
+msgid "(borrar)"
+msgstr "(delete)"
+
+msgid "Cambiar «%1» por «%2»"
+msgstr "Change “%1” to “%2”"
+
+msgid "Sin sugerencia automática."
+msgstr "No automatic suggestion."
+
+msgid "Ignorar"
+msgstr "Ignore"
+
+msgid "Revisando los textos…"
+msgstr "Checking the texts…"
+
+msgid "Cerrar"
+msgstr "Close"
+
+msgid "Esta página no tiene textos que revisar."
+msgstr "This page has no texts to check."
+
+msgid "✅ Sin faltas en %1."
+msgstr "✅ No mistakes in %1."
+
+msgid "Pulsa una sugerencia para corregir o «Ignorar»."
+msgstr "Click a suggestion to fix it, or “Ignore”."
+
+msgid "✅ Revisión terminada."
+msgstr "✅ Check finished."
+
+msgid "Preparando…"
+msgstr "Preparing…"
+
+msgid "Quedan %1."
+msgstr "%1 left."
+
+msgid "%1 en %2."
+msgstr "%1 in %2."
+
+msgid "✅ No he encontrado faltas en los %1 textos del álbum."
+msgstr "✅ No mistakes found in the %1 texts of the album."
+
+msgid "Revisando… %1 de %2 textos"
+msgstr "Checking… %1 of %2 texts"
+
+msgid "El corrector pide una pausa; sigo en 30 segundos…"
+msgstr "The spell checker asked for a pause; continuing in 30 seconds…"
+
+msgid "texto"
+msgstr "text"
+
+msgid "textos"
+msgstr "texts"
+
+msgid "posible error"
+msgstr "possible mistake"
+
+msgid "posibles errores"
+msgstr "possible mistakes"
+
+msgid "texto revisado"
+msgstr "text checked"
+
+msgid "textos revisados"
+msgstr "texts checked"
+
+msgid "aviso"
+msgstr "warning"
+
+msgid "avisos"
+msgstr "warnings"
+
+msgid "Elige al menos un paquete .zip."
+msgstr "Choose at least one .zip package."
+
+msgid "Hecho: %1 de %2 páginas importadas."
+msgstr "Done: %1 of %2 pages imported."
+
+msgid "Recargando…"
+msgstr "Reloading…"
+
+msgid "subiendo"
+msgstr "uploading"
+
+msgid "%1 imágenes"
+msgstr "%1 images"
+
+msgid "sustituida"
+msgstr "replaced"
+
+msgid "No hay páginas publicadas."
+msgstr "There are no published pages."
+
+msgid "Preparando página %1 de %2…"
+msgstr "Preparing page %1 of %2…"
+
+msgid "Generando el archivo…"
+msgstr "Generating the file…"
+
+msgid "¡Listo! %1 páginas."
+msgstr "Done! %1 pages."
+
+msgid "Elige primero el archivo .zip de la copia."
+msgstr "First choose the backup .zip file."
+
+msgid ""
+"Se va a SUSTITUIR todo el álbum actual por el de la copia «%1». ¿Continuar?"
+msgstr ""
+"The WHOLE current album will be REPLACED with the one in the backup “%1”. "
+"Continue?"
+
+msgid "Restaurando…"
+msgstr "Restoring…"
+
+msgid "Subiendo %1 %…"
+msgstr "Uploading %1 %…"
+
+msgid "✓ Restaurado: %1 páginas, %2 colaboradores, %3 imágenes. Recargando…"
+msgstr "✓ Restored: %1 pages, %2 collaborators, %3 images. Reloading…"

@@ -1,251 +1,131 @@
-# Private Album (WordPress Plugin)
+# Álbum privado (plugin de WordPress)
 
-A scrapbook-style album. Each contributor enters through a **personal
-link** (no account required), creates their page (photos with cropping
-and rotation, frames, filters, comments, free-form text, and
-background), and submits it for review. You approve it. The album is
-visible only to the **recipient** (using their WordPress account), the
-contributors, and the administrators.
+Álbum tipo scrapbook. Cada colaborador entra con un **enlace personal** (sin cuenta), monta su página (fotos con recorte y giro, marcos, filtros, comentarios, textos libres, fondo) y la envía a revisión. Tú apruebas. El álbum solo lo ven el **destinatario** (con su usuario de WordPress), los colaboradores y los administradores.
 
-## Installation
+## Instalación
 
-1.  Go to *Plugins → Add New → Upload Plugin* → select
-    `album-privado.zip` → Activate.
-2.  When activated, two pages are created:
-    -   **Album -- my page** (`[album_privado_editor]`): where
-        contributors work.
-    -   **Album** (`[album_privado]`): the album itself.
+1. *Plugins → Añadir nuevo → Subir plugin* → `album-privado.zip` → Activar.
+2. Al activarlo se crean dos páginas:
+   - **Álbum – mi página** (`[album_privado_editor]`): donde trabajan los colaboradores.
+   - **Álbum** (`[album_privado]`): el álbum.
+   Puedes renombrarlas, moverlas o usar otras páginas con esos shortcodes (cámbialo en *Álbum privado → Ajustes*). Quítalas del menú del sitio si no quieres que aparezcan.
+3. *Álbum privado → Ajustes*: título, **destinatario** (crea antes su usuario como «Suscriptor»), email de avisos y páginas máximas por colaborador.
+4. *Álbum privado → Fondos*: sube el catálogo de fondos (apaisados, 3:2, ~1800 × 1200 px).
+5. *Álbum privado → Colaboradores*: añade a cada persona y copia su enlace (o pulsa «Enviar enlace» si pusiste su email).
 
-    You can rename or move these pages, or use other pages with those
-    shortcodes (change this under *Private Album → Settings*). Remove
-    them from the site's menu if you do not want them to appear there.
-3.  Go to *Private Album → Settings*: set the title, **recipient**
-    (first create their WordPress user account with the «Subscriber»
-    role), notification email, and maximum number of pages per
-    contributor.
-4.  Go to *Private Album → Backgrounds*: upload the background catalogue
-    (landscape, 3:2, approx. 1800 × 1200 px).
-5.  Go to *Private Album → Contributors*: add each person and copy their
-    link (or click «Send link» if you have entered their email address).
+## Portada y visor
 
-## Cover and viewer
+En *Ajustes → Portada del álbum* eliges el estilo:
 
-Under *Settings → Album cover*, choose the style:
+- **Collage automático** (por defecto): hasta 7 fotos de las páginas publicadas, elegidas al azar cada vez, alrededor de una tarjeta con el título y la dedicatoria.
+- **Imagen propia**: subes una imagen (mejor apaisada, ~2400 × 1600 px) y el título va encima.
+- **Papel**: solo título y dedicatoria con un marco clásico.
 
--   **Automatic collage** (default): up to 7 photos from published
-    pages, selected at random each time, arranged around a card
-    containing the title and dedication.
--   **Custom image**: upload an image (preferably landscape, approx.
-    2400 × 1600 px); the title is displayed over it.
--   **Paper**: title and dedication only, with a classic frame.
+La portada no muestra nombres. En el visor, junto a los botones, aparece «Página 3 de 12 · ✍️ Laura»; si desmarcas *Autor de cada página*, solo «Página 3 de 12» (y los nombres ni siquiera se envían al navegador).
 
-The cover does not display names. In the viewer, next to the buttons,
-you will see «Page 3 of 12 · ✍️ Laura». If you uncheck *Page author*,
-only «Page 3 of 12» is shown (the names are not even sent to the
-browser).
+## Secciones y portadas intermedias
 
-## Sections and section covers
+En *Álbum privado → Organizar*:
 
-Under *Private Album → Organize*:
+- **Añadir sección** con su nombre. Ordénalas con ↑ ↓ o arrastrando por el asa ⠿.
+- **Portada intermedia** de cada sección, a elegir:
+  - *Título y texto*: sobre papel con marco.
+  - *Imagen propia*: subes una imagen y el título y el texto van encima.
+  - *Diseño en el editor*: pulsa «✏️ Diseñar la portada» y la montas con el mismo editor scrapbook que los colaboradores (fotos, textos, fondos). Se guarda sola.
+- **Colocar páginas**: arrástralas entre secciones o dentro de una, o usa el desplegable y las flechas ← → (útil en tablet o móvil). Pulsa **Guardar organización**.
+- Las páginas que apruebes llegan a «Sin sección», que se muestra al final del álbum sin portada. Las secciones vacías no aparecen.
 
--   **Add section** and give it a name. Reorder sections using ↑ ↓ or by
-    dragging the ⠿ handle.
--   Choose an **intermediate cover** for each section:
-    -   *Title and text*: displayed on paper with a frame.
-    -   *Custom image*: upload an image, with the title and text
-        displayed over it.
-    -   *Design in the editor*: click «✏️ Design cover» and create it
-        using the same scrapbook editor as contributors (photos, text,
-        backgrounds). It is saved automatically.
--   **Arrange pages**: drag them between sections or within a section,
-    or use the drop-down menu and the ← → arrows (useful on tablets or
-    phones). Click **Save organization**.
--   Pages you approve are placed in «Unsectioned», which appears at the
-    end of the album without a cover. Empty sections are not displayed.
+En el visor, cada sección empieza con su portada; la barra inferior indica la sección y la página («La familia · Página 3 de 12 · ✍️ Laura») y un desplegable permite saltar a cualquier sección.
 
-In the viewer, each section begins with its cover. The bottom bar shows
-the section and page («The family · Page 3 of 12 · ✍️ Laura»), and a
-drop-down menu lets you jump to any section.
+## Editar como administrador
 
-## Editing as an administrator
+*Álbum privado → Páginas* muestra todas las páginas de todos los colaboradores. Con **✏️ Editar** abres cualquiera en el mismo editor; lo que guardas se publica directamente (las fotos nuevas quedan a nombre del dueño de la página). También hay un enlace «✏️ Editar» en cada página de *Organizar*. Si entras en la página del editor de la web sin enlace siendo administrador, te remite aquí.
 
-*Private Album → Pages* displays all pages from all contributors. Click
-**✏️ Edit** to open any page in the same editor; anything you save is
-published directly (new photos are assigned to the page owner). There is
-also an «✏️ Edit» link on each page under *Organize*. If, as an
-administrator, you visit the website's editor page without using a
-contributor link, you will be redirected here.
+## Idiomas (español / English)
 
-## Spellcheck
+- **Panel de administración**: en español o inglés, por persona. Arriba a la derecha de cada pantalla del álbum hay un selector «🌐 Idioma del panel»: *Automático* (sigue el idioma del perfil de WordPress), *Español* o *English*. Solo afecta a quien lo cambia.
+- **Correos a colaboradores** (enlace, página devuelta): en el idioma de cada colaborador (*Colaboradores → Editar → Idioma de sus correos*).
+- **Aviso de página pendiente**: en el idioma del administrador que lo recibe.
+- El editor de los colaboradores y el visor del álbum siguen en español.
+- Traducción: `languages/album-privado-en_US.po` / `.mo`.
 
-Using LanguageTool (spelling, accents, agreement, and punctuation):
+## Revisar ortografía
 
--   **One page**: click «🔤 Check spelling» on each page awaiting review
-    and on each already published page (*Review*).
--   **Entire album**: click «🔤 Check spelling across the entire album»
-    at the top of *Review*. It checks published and pending pages,
-    section covers (title, text, and design), the title, dedication, and
-    welcome message. It works in batches, with a progress bar, and
-    groups alerts by page with a link to open each one.
--   Click a suggestion to correct and save it immediately. On a
-    published page, the album version is corrected (and the draft too,
-    if it contains the same text); on a pending page, the draft is
-    corrected. «Ignore» dismisses the alert.
--   Only text is sent to the server under *Settings →
-    Spellchecker*---never photos (by default, the free public service is
-    used; if it requests a pause, the check waits and resumes
-    automatically).
+Con LanguageTool (faltas, tildes, concordancias, puntuación):
 
-## Bulk review
+- **Una página**: botón «🔤 Revisar ortografía» en cada página pendiente y en cada página ya publicada (*Revisión*).
+- **Todo el álbum**: botón «🔤 Revisar la ortografía de todo el álbum» arriba en *Revisión*. Revisa páginas publicadas y pendientes, portadas de sección (título, texto y diseño), título, dedicatoria y bienvenida. Va por tandas, con barra de progreso, y agrupa los avisos por página con un enlace para abrirla.
+- Pulsar una sugerencia corrige y guarda al momento. En una página publicada se corrige la versión del álbum (y el borrador si tiene el mismo texto); en una pendiente, el borrador. «Ignorar» descarta el aviso.
+- Solo se envían los textos, nunca las fotos, al servidor de *Ajustes → Corrector ortográfico* (por defecto el servicio público gratuito; si pide pausa, la revisión espera y continúa sola).
 
-Under *Review*, select the pending pages (or «Select all») and click
-«Approve selected». If a contributor changes a page while you are
-reviewing it, that page will not be approved and a notification will be
-displayed.
+## Revisión en bloque
 
-## Pages: limits and splitting
+En *Revisión*, marca las páginas pendientes (o «Seleccionar todas») y pulsa «Aprobar las marcadas». Si un colaborador cambia una página mientras la revisas, esa no se aprueba y se avisa.
 
--   **Limit per contributor**: under *Contributors → Edit*, set the
-    maximum number of pages for each person. If left blank, the general
-    limit under *Settings* applies. The list shows «used / maximum».
--   **＋ Page**: this option is always visible in the editor. Once the
-    limit is reached, it is disabled and an explanation is displayed,
-    along with the «x of y» counter.
--   **＋ New page** (administrator): under *Pages*, next to each
-    contributor's name, subject to their limit.
--   **✂️ Split page**: select which photos and text should be moved to a
-    new page. The new page is created immediately afterwards (with the
-    same background, section, and position in the album), subject to the
-    limit. For contributors, both pages remain drafts; for
-    administrators, they are published directly.
+## Páginas: límites y separar
 
-## Backgrounds
+- **Límite por colaborador**: en *Colaboradores → Editar* pon el máximo de páginas de cada persona. Vacío = el límite general de *Ajustes*. La lista muestra «usadas / máximo».
+- **＋ Página**: en el editor siempre está visible; si se llega al límite aparece desactivado con una explicación y el contador «x de y».
+- **＋ Nueva página** (administrador): en *Páginas*, junto al nombre de cada colaborador, respetando su límite.
+- **✂️ Separar página**: marca qué fotos y textos pasan a una página nueva. Se crea justo detrás (mismo fondo, misma sección y orden en el álbum), dentro del límite. Como colaborador ambas quedan como borrador; como administrador se publican directamente.
 
-*Private Album → Backgrounds* displays the catalogue and the backgrounds
-uploaded by each contributor (including those used for section covers),
-together with the number of pages using each one. Only unused
-backgrounds can be deleted, either individually or all unused uploads at
-once (this button does not affect the catalogue).
+## Fondos
 
-## Viewer: slideshow and music
+*Álbum privado → Fondos* muestra el catálogo y los fondos que ha subido cada colaborador (y los de las portadas de sección), con cuántas páginas usan cada uno. Solo se pueden eliminar los que no se usan, de uno en uno o todos los subidos sin usar de golpe (el catálogo no se toca con ese botón).
 
--   **Controls**: large arrows on either side of the page (shown on
-    mouse hover; on mobile, swipe), a bottom bar with previous/next, a
-    progress bar, section navigation, and full-screen mode. Keyboard
-    shortcuts: ← → to turn pages, space to start the slideshow, M for
-    music.
--   **Slideshow** (▶ Play): automatically turns the pages; the gold line
-    at the top indicates the time. Set the number of seconds per page
-    under *Settings*.
--   **Music**: under *Settings → Viewer*, upload one or more tracks
-    (MP3, M4A, AAC, or OGG). They play in sequence and loop when the
-    album is opened (browsers do not allow playback before the first
-    user interaction). Each person can mute the music using the ♪
-    button, and the browser remembers their choice. Music is also
-    included in the offline album and the backup. Only use music that
-    you are allowed to share.
+## Visor: pase automático y música
 
-## Copying and pasting in the editor
+- **Controles**: flechas grandes a los lados de la página (aparecen al pasar el ratón; en el móvil, desliza), barra inferior con anterior/siguiente, barra de progreso, salto a secciones y pantalla completa. Teclado: ← → para pasar, espacio para el pase automático, M para la música.
+- **Pase automático** (▶ Reproducir): pasa las páginas solo; la línea dorada de arriba marca el tiempo. Segundos por página en *Ajustes*.
+- **Música**: en *Ajustes → Visor* subes una o varias canciones (MP3, M4A, AAC u OGG); suenan en orden y en bucle al abrir el álbum (los navegadores no dejan que suene antes de la primera pulsación). Cada persona puede silenciarla con el botón ♪ y el navegador lo recuerda. También va en el álbum sin conexión y en la copia de seguridad. Usa solo música que puedas compartir.
 
-Select a photo or text and click **Copy** (or Ctrl/⌘+C), switch pages,
-and click **📋 Paste** (or Ctrl/⌘+V). You can also **Copy entire page**,
-**Duplicate** (Ctrl/⌘+D), and cut (Ctrl/⌘+X). Copied content is retained
-even after reloading the page. Each contributor has their own clipboard;
-the administrator has one shared clipboard for all the pages and covers
-they edit. When photos belonging to another person are pasted, the
-plugin creates a separate copy for the destination page.
+## Copiar y pegar en el editor
 
-## Export and backup
+Selecciona una foto o un texto y pulsa **Copiar** (o Ctrl/⌘+C), cambia de página y pulsa **📋 Pegar** (o Ctrl/⌘+V). También: **Copiar toda la página**, **Duplicar** (Ctrl/⌘+D) y cortar (Ctrl/⌘+X). Lo copiado se conserva aunque recargues. Cada colaborador tiene su propio portapapeles; el administrador tiene uno común para todas las páginas y portadas que edita, y al pegar fotos de otra persona el plugin hace una copia propia para la página de destino.
 
-Under *Private Album → Export*:
+## Exportar y copia de seguridad
 
--   **PDF**: the published album (cover, section covers, and pages) as a
-    30 × 20 cm photo book, landscape A4, or screen size, in high,
-    medium, or print quality. It is generated in your browser.
--   **JPG of each page (.zip)**: one image per page, as required by
-    photo-book services.
--   **Offline album (.zip)**: the viewer and all photos. Open
-    `index.html` by double-clicking it; no internet connection or
-    WordPress installation is required.
--   **Backup (.zip)**: everything (contributors and their links, drafts
-    and published pages, sections, backgrounds, photos, and settings).
--   **Restore**: replaces the entire album with the contents of a
-    backup. The upload is performed in 2 MB chunks, so the server's
-    upload-size limit does not affect it. Contributors' links continue
-    to work.
+*Álbum privado → Exportar*:
 
-## Importing pre-designed pages
+- **PDF**: el álbum publicado (portada, portadas de sección y páginas) en fotolibro 30 × 20 cm, A4 apaisado o tamaño pantalla, con calidad alta, media o de imprenta. Se genera en tu navegador.
+- **JPG de cada página (.zip)**: una imagen por página, lo que piden los servicios de fotolibro.
+- **Álbum sin conexión (.zip)**: el visor y todas las fotos; se abre `index.html` con doble clic, sin internet ni WordPress.
+- **Copia de seguridad (.zip)**: todo (colaboradores con sus enlaces, borradores y páginas publicadas, secciones, fondos, fotos y ajustes).
+- **Restaurar**: sustituye todo el álbum por el de una copia. Se sube por trozos de 2 MB, así que no le afecta el límite de subida del servidor. Los enlaces de los colaboradores siguen funcionando.
 
-Under *Organize → 📦 Import pages from ZIP packages*, you can upload
-several packages at once (.zip files, one page per package, containing
-`page.json` and its images). The pages are imported as published pages,
-under the specified author's name (the person is created as a
-contributor if they do not already exist, and can edit the page using
-their link) and in the specified section (which is created if it does
-not exist). If you import the same package again, the page is replaced
-rather than duplicated. Each package is uploaded separately, so only the
-server's per-file upload-size limit applies (displayed on screen).
+## Importar páginas ya maquetadas
 
-## Workflow
+En *Organizar → 📦 Importar páginas desde paquetes ZIP* puedes subir de una vez varios paquetes (.zip, una página cada uno, con `page.json` y sus imágenes). Las páginas entran publicadas, a nombre del autor indicado (se crea como colaborador si no existe, y puede retocarlas con su enlace) y en la sección indicada (se crea si no existe). Si vuelves a importar el mismo paquete, la página se sustituye en lugar de duplicarse. Cada paquete se sube por separado, así que solo cuenta el límite de subida por archivo del servidor (aparece en pantalla).
 
--   The contributor opens their link, creates their page (which is saved
-    automatically), and clicks **Submit for review**. You receive an
-    email.
--   Under *Private Album → Review*, you see the new version alongside
-    the published version. Click **Approve and publish** or **Return**
-    with a comment (the contributor receives it by email if they have
-    provided an email address).
--   If a contributor edits an already published page, the album
-    continues to display the approved version until you approve the new
-    one. If they change a page while you are reviewing it, approval is
-    blocked and you are notified.
--   **Deactivate** a link to prevent the contributor from editing or
-    viewing the album; their published pages remain. **New link**
-    invalidates the previous one. **Delete** removes their pages and
-    photos.
--   The recipient opens the **Album** page using their WordPress
-    account. If they are not logged in, they will be asked to sign in.
+## Flujo
 
-## Photo privacy
+- El colaborador abre su enlace, monta la página (se guarda sola) y pulsa **Enviar a revisión**. Te llega un email.
+- En *Álbum privado → Revisión* ves la nueva versión junto a la publicada. **Aprobar y publicar** o **Devolver** con un comentario (le llega por email si tiene email).
+- Si cambia una página ya publicada, el álbum sigue mostrando la versión aprobada hasta que apruebes la nueva. Si la cambia mientras la estás revisando, la aprobación se bloquea y te avisa.
+- **Desactivar** un enlace impide editar y ver el álbum, pero sus páginas publicadas se quedan. **Nuevo enlace** invalida el anterior. **Eliminar** borra sus páginas y fotos.
+- El destinatario entra en la página **Álbum** con su usuario; si no ha iniciado sesión, se le pide.
 
-Photos are not stored in the media library. They are saved in
-`wp-content/uploads/album-privado-XXXX/` (with a random folder name),
-using random file names. They are reprocessed on upload (EXIF data,
-including GPS location, is removed, and image dimensions are limited to
-2400 px). Photos are served only through WordPress, which checks who is
-requesting them.
+## Privacidad de las fotos
 
--   **Apache / LiteSpeed** (most hosting providers): the folder is
-    blocked using `.htaccess`.
+Las fotos no van a la biblioteca de medios. Se guardan en `wp-content/uploads/album-privado-XXXX/` (nombre aleatorio), con nombres de archivo aleatorios, y se reprocesan al subir (se elimina el EXIF, incluida la ubicación GPS, y se limitan a 2400 px). Solo se sirven a través de WordPress comprobando quién las pide.
 
--   **Nginx**: `.htaccess` rules do not apply. Random file names make
-    the photos difficult to guess, but to block the folder completely,
-    add the following to the server configuration:
+- **Apache / LiteSpeed** (la mayoría de hostings): la carpeta queda bloqueada con `.htaccess`.
+- **Nginx**: `.htaccess` no se aplica. Los nombres aleatorios hacen que no se puedan adivinar, pero para bloquear la carpeta del todo añade a la configuración del servidor:
 
-    ``` nginx
-    location ~* /wp-content/uploads/album-privado- { deny all; return 404; }
-    ```
+  ```nginx
+  location ~* /wp-content/uploads/album-privado- { deny all; return 404; }
+  ```
 
-Album pages are marked as *do not cache* and *noindex*. If you use a
-caching plugin that does not respect `DONOTCACHEPAGE`, manually exclude
-these two pages.
+Las páginas del álbum se marcan como *no cachear* y *noindex*. Si usas un plugin de caché que no respete `DONOTCACHEPAGE`, excluye esas dos páginas manualmente.
 
-## Requirements
+## Requisitos
 
-WordPress 6.0+, PHP 7.4+ with GD or Imagick (standard installations).
-Works on mobile devices (dragging, rotating, and scaling using handles).
+WordPress 6.0+, PHP 7.4+ con GD o Imagick (lo normal). Funciona en móvil (arrastrar, girar y escalar con los tiradores).
 
-## Uninstallation
+## Desinstalación
 
-By default, uninstalling the plugin **does not** delete photos or data.
-To delete everything, tick the checkbox under *Settings* before
-uninstalling.
+Por defecto, desinstalar el plugin **no** borra fotos ni datos. Para borrarlo todo, marca la casilla en *Ajustes* antes de desinstalar.
 
-## Credits
+## Créditos
 
-Fabric.js 5.3.0 and Cropper.js 1.6.2 (MIT), Caveat and Playfair Display
-fonts (OFL), all bundled with the plugin: nothing is loaded from
-external servers.
-
-##Author
-Oscar Trull.
+Fabric.js 5.3.0 y Cropper.js 1.6.2 (MIT), fuentes Caveat y Playfair Display (OFL), incluidas en el plugin: no se carga nada de servidores externos.

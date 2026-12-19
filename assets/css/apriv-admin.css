@@ -1,0 +1,101 @@
+.apriv-admin .apriv-card { background: #fff; border: 1px solid #dcdcde; border-radius: 6px; padding: 12px 16px; margin: 12px 0; }
+.apriv-admin .apriv-card h3 { margin-top: 4px; }
+.apriv-admin .apriv-muted { color: #646970; font-weight: normal; font-size: 13px; }
+.apriv-admin .apriv-prev-row { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 16px; }
+.apriv-admin .apriv-prev-fig { margin: 0; }
+.apriv-admin .apriv-prev-fig figcaption { font-weight: 600; margin-bottom: 6px; }
+.apriv-admin .apriv-preview { width: 100%; line-height: 0; border-radius: 4px; overflow: hidden; background: #f0ebe1; }
+.apriv-admin .apriv-preview-empty { aspect-ratio: 3 / 2; display: flex; align-items: center; justify-content: center; line-height: 1; color: #888; }
+.apriv-admin .apriv-actions { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; margin-top: 12px; }
+.apriv-admin .apriv-inline { display: inline-flex; gap: 6px; align-items: center; margin: 0; }
+.apriv-admin .apriv-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 12px; }
+.apriv-admin .apriv-card-small { margin: 0; }
+.apriv-admin .apriv-card-small .apriv-prev-fig figcaption:empty { display: none; }
+.apriv-admin .apriv-badge { display: inline-block; background: #fcf0d4; color: #7a5300; border-radius: 3px; padding: 1px 6px; font-size: 12px; font-weight: normal; }
+.apriv-admin .apriv-copy { display: flex; gap: 6px; }
+.apriv-admin .apriv-copy input { width: 100%; min-width: 240px; font-family: monospace; font-size: 12px; }
+.apriv-admin .apriv-row-actions form { margin: 2px 2px 2px 0; }
+.apriv-admin .apriv-inactive td { opacity: .6; }
+.apriv-admin .apriv-bg-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(180px, 1fr)); gap: 12px; }
+.apriv-admin .apriv-bg-item { background: #fff; border: 1px solid #dcdcde; border-radius: 6px; padding: 6px; text-align: center; }
+.apriv-admin .apriv-bg-item img { width: 100%; aspect-ratio: 3 / 2; object-fit: cover; display: block; border-radius: 4px; margin-bottom: 4px; }
+
+/* Organizar */
+.apriv-org-add { margin: 12px 0 16px; display: flex; gap: 6px; flex-wrap: wrap; }
+.apriv-org-section { background: #fff; border: 1px solid #dcdcde; border-radius: 6px; padding: 12px 16px; margin: 0 0 14px; }
+.apriv-org-section.is-dragging { opacity: .5; }
+.apriv-org-unassigned { background: #f6f7f7; border-style: dashed; }
+.apriv-org-head { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+.apriv-org-head h2 { margin: 0; font-size: 1.2em; }
+.apriv-org-grip { cursor: grab; font-size: 18px; color: #8c8f94; user-select: none; }
+.apriv-org-title { font-size: 1.15em; font-weight: 600; min-width: 260px; }
+.apriv-org-sec-tools { margin-left: auto; display: inline-flex; gap: 4px; align-items: center; }
+.apriv-org-cover { display: grid; grid-template-columns: minmax(0, 1fr) 240px; gap: 14px; margin: 10px 0; padding: 10px 12px; background: #f6f7f7; border-radius: 4px; }
+.apriv-org-cover-fields { display: flex; flex-direction: column; gap: 8px; }
+.apriv-org-styles { display: flex; gap: 16px; flex-wrap: wrap; }
+.apriv-org-when[hidden], .apriv-org-cover textarea[hidden], .apriv-org-cover-prev[hidden] { display: none; }
+.apriv-org-img { max-width: 160px; height: auto; vertical-align: middle; border-radius: 3px; }
+.apriv-org-cover-prev { align-self: start; }
+.apriv-org-list { list-style: none; margin: 6px 0 0; padding: 8px; display: grid; grid-template-columns: repeat(auto-fill, minmax(190px, 1fr)); gap: 10px; min-height: 60px; border-radius: 4px; border: 2px dashed transparent; }
+.apriv-org-list.is-over { border-color: #2271b1; background: #f0f6fc; }
+.apriv-org-page { background: #fff; border: 1px solid #dcdcde; border-radius: 4px; padding: 6px; cursor: grab; margin: 0; }
+.apriv-org-page.is-dragging { opacity: .4; }
+.apriv-org-meta { margin: 4px 0; font-size: 13px; }
+.apriv-org-ctrl { display: flex; gap: 4px; align-items: center; }
+.apriv-org-ctrl select { flex: 1; min-width: 0; font-size: 12px; }
+.apriv-org-empty { display: none; color: #8c8f94; align-self: center; padding: 14px; }
+.apriv-org-list.is-empty .apriv-org-empty { display: block; }
+.apriv-org-save { position: sticky; bottom: 0; background: #f0f0f1; padding: 10px 0; margin: 0; }
+@media (max-width: 782px) { .apriv-org-cover { grid-template-columns: 1fr; } }
+
+/* Diseñador de portadas de sección (editor dentro del panel) */
+.apriv-org-design .apriv.apriv-editor { width: auto !important; max-width: 1280px !important; margin: 0 !important; }
+
+/* Importar */
+.apriv-org-import { background: #fff; border: 1px solid #dcdcde; border-radius: 6px; padding: 10px 16px; margin: 0 0 14px; }
+.apriv-org-import summary { cursor: pointer; font-weight: 600; }
+.apriv-imp-log { margin: 6px 0 0 18px; font-family: monospace; font-size: 12px; }
+.apriv-imp-log .is-ok { color: #00733a; }
+.apriv-imp-log .is-error { color: #b32d2e; }
+.apriv-admin .apriv-edit { margin-top: 4px; }
+.apriv-admin .apriv-edit summary { cursor: pointer; color: #2271b1; font-size: 12px; }
+.apriv-admin .apriv-edit form { margin-top: 6px; display: flex; flex-direction: column; gap: 4px; max-width: 260px; }
+.apriv-admin .apriv-bg-use { font-size: 12px; color: #00733a; margin: 2px 0 4px; }
+.apriv-admin .apriv-bg-item.is-unused .apriv-bg-use { color: #8c8f94; }
+.apriv-admin .apriv-bg-item.is-unused img { opacity: .75; }
+.apriv-admin .apriv-org-editlink { font-size: 12px; text-decoration: none; margin-left: 4px; }
+.apriv-admin .apriv-music-list { margin: 0 0 8px 18px; }
+.apriv-admin .apriv-music-list li { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; margin-bottom: 6px; }
+.apriv-admin .apriv-music-list audio { height: 32px; }
+.apriv-admin .apriv-pages-h { display: flex; align-items: center; gap: 10px; }
+.apriv-admin .apriv-bulk { position: sticky; top: 32px; z-index: 5; display: flex; align-items: center; gap: 12px; background: #fff; border: 1px solid #dcdcde; border-radius: 6px; padding: 10px 14px; margin: 8px 0 14px; }
+.apriv-admin .apriv-bulk-all { font-weight: 600; }
+.apriv-admin .apriv-bulk-pick { float: right; font-weight: 600; cursor: pointer; padding: 4px 10px; border: 1px solid #dcdcde; border-radius: 4px; background: #f6f7f7; }
+.apriv-admin .apriv-card.is-picked { outline: 3px solid #2271b1; outline-offset: -1px; }
+.apriv-admin .apriv-card.is-picked .apriv-bulk-pick { background: #2271b1; color: #fff; border-color: #2271b1; }
+
+/* Corrector ortográfico */
+.apriv-admin .apriv-spell-btn { margin-right: 8px; }
+.apriv-admin .apriv-spell { margin-top: 12px; padding: 12px 14px; background: #fcfcfc; border: 1px solid #dcdcde; border-left: 4px solid #2271b1; border-radius: 4px; }
+.apriv-admin .apriv-spell-list { margin: 8px 0 0; list-style: none; }
+.apriv-admin .apriv-spell-item { margin-bottom: 12px; padding-bottom: 10px; border-bottom: 1px dashed #e0e0e0; }
+.apriv-admin .apriv-spell-text { margin: 0 0 4px; font-size: 15px; }
+.apriv-admin .apriv-spell-text mark { background: #ffe1e1; color: #b32d2e; text-decoration: underline wavy #d63638; padding: 0 1px; border-radius: 2px; }
+.apriv-admin .apriv-spell-msg { margin: 0 0 6px; color: #50575e; font-size: 13px; }
+.apriv-admin .apriv-spell-acts { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
+.apriv-admin .apriv-spell-fix { font-weight: 600; }
+.apriv-admin .apriv-spell-ok { color: #00733d; margin: 0; }
+.apriv-admin .apriv-spell-err { color: #b32d2e; margin: 4px 0 0; }
+.apriv-admin .apriv-spell-close { margin-left: 6px; }
+.apriv-admin .apriv-spell-foot { margin: 6px 0 0; font-size: 12px; }
+.apriv-admin .apriv-spell-all-box { margin: 14px 0 6px; }
+.apriv-admin .apriv-spell-group { list-style: none; margin: 16px 0 6px; padding: 6px 10px; background: #f0f6fc; border-radius: 4px; }
+.apriv-admin .apriv-spell-group a { margin-left: 6px; }
+.apriv-admin .apriv-spell-progress { width: 100%; max-width: 420px; height: 10px; }
+.apriv-admin .apriv-card-small .apriv-spell-btn { margin: 6px 0; }
+.apriv-admin .apriv-card-small .apriv-spell { font-size: 13px; }
+
+
+/* Selector de idioma del panel */
+.apriv-lang { float: right; margin: 10px 20px 0 12px; font-size: 13px; }
+.apriv-lang select { font-size: 13px; min-height: 26px; padding: 0 24px 0 6px; }
